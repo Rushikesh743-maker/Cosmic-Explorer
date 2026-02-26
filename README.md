@@ -1,73 +1,28 @@
-# Welcome to your Lovable project
+Cosmic Explorer – 3D Space Exploration with Three.js 🌌🚀
+Overview
 
-## Project info
+Cosmic Explorer is an interactive 3D web application that lets users explore the universe in a fully immersive environment. Built using Three.js, the project provides realistic 3D models of planets, stars, and galaxies, along with smooth animations and interactive camera controls. Perfect for anyone curious about space!
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Features
 
-## How can I edit this code?
+3D Solar System: Explore planets with realistic textures, rotation, and orbit animations.
 
-There are several ways of editing your application.
+Camera Controls: Zoom, rotate, and pan around celestial objects for full exploration.
 
-**Use Lovable**
+Starfield & Background: Realistic 3D stars and cosmic backgrounds for immersion.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Interactive Info Panels: Click planets or stars to view detailed information and facts.
 
-Changes made via Lovable will be committed automatically to this repo.
+Animations: Smooth rotations, orbits, and transitions using Three.js animations.
 
-**Use your preferred IDE**
+Responsive Design: Works on desktop and mobile browsers with WebGL support.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Technologies Used
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Frontend: HTML, CSS, JavaScript
 
-Follow these steps:
+3D Graphics: Three.js (WebGL)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Styling & UI: Tailwind CSS / Bootstrap
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Textures & Assets: NASA public domain textures or free space images
